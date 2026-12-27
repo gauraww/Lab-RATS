@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lab-RATS Tactical//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:STB-1798401136896@labrats.local
+SUMMARY:Join This
+DESCRIPTION:CRITICAL UPDATE REQUIRED: https://lab-rats-h5hp.onrender.com/l/meeting
+URL:https://lab-rats-h5hp.onrender.com/l/meeting
+END:VEVENT
+END:VCALENDAR
